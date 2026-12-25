@@ -11,8 +11,6 @@ validation and stacking.
 | Irrigation Need (S6E4) | 942 / 4,316 (top 22%) |
 | Smartphone Addiction (S6E8) | 840 / 3,532 (top 24%) |
 
-Code: [KaggleProjects](https://github.com/kemda2/KaggleProjects)
-
 ## Tools
 Python, pandas, scikit-learn, LightGBM, XGBoost, CatBoost, Optuna
 
