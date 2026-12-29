@@ -1,4 +1,4 @@
-# Kemal Musab Dayioglu
+# Kemal Dayioglu
 
 I build machine learning models for tabular data and turn them into working services. I also have more than 8 years of experience as a customer quality engineer in the machinery and automotive industries, so manufacturing data is where I feel most at home.
 
